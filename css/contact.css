@@ -1,0 +1,40 @@
+.contact_container {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact_content {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.contact_content h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact_content p {
+  margin-bottom: 30px;
+}
+
+.contact_form input,
+.contact_form textarea {
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  font-size: 14px;
+}
+
+.contact_form button {
+  padding: 12px;
+  border: none;
+  background-color: #000000;
+  color: #ffffff;
+}
